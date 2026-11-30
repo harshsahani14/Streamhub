@@ -36,7 +36,7 @@ export async function signup(req,res){
 
         const idx = Math.floor(Math.random()*100) +1 // generates a random index from 1 to 100 inclusive
 
-        const avatar = `https://avatar.iran.liara.run/public/${idx}.png`
+        const avatar = `https://api.dicebear.com/11.x/avataaars/svg?seed=${idx}.png`
 
         const newUser = await User.create({
             email,
